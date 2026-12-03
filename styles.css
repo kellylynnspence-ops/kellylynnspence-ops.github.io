@@ -1,0 +1,21 @@
+body{
+  padding: 25px;
+
+  #section {
+    background: lavender;
+    display: flex;
+    justify-content: space-around;
+  }
+}
+.title {
+	color: #f70aac;
+}
+
+img {
+width: 300px;
+}
+
+.test-class {
+  color: #0fe93e;
+  font-size: x-large;
+}
